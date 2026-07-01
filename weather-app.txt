@@ -1,0 +1,23 @@
+WeatherApp/
+│
+├── assets/
+│
+├── weather/
+│   ├── __init__.py
+│   ├── api.py
+│   ├── converter.py
+│   ├── forecast.py
+│   ├── location.py
+│   └── validator.py
+│
+├── ui/
+│   ├── __init__.py
+│   ├── app.py
+│   ├── styles.py
+│   ├── widgets.py
+│   └── images.py
+│
+├── config.py
+├── main.py
+├── requirements.txt
+└── README.md
